@@ -1,0 +1,134 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Mateo Escobedo Fraga" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <link rel="icon" type="image/x-icon" href="multimedia/favicon.ico" />
+</head>
+
+<body>
+    <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html" title="Página principal del proyecto LaVuelta2026">LaVuelta2026</a></h1>
+        <nav>
+            <a href="index.html" title="Documento index del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page"
+                title="Documento ciclista del proyecto LaVuelta2026">Ciclista</a>
+            <a href="equipo.html" title="Documento equipo del proyecto LaVuelta2026">Equipo</a>
+            <a href="etapa.html" title="Documento etapa del proyecto LaVuelta2026">Etapa</a>
+            <a href="meteorologia.html" title="Documento meteorología del proyecto LaVuelta2026">Meteorología</a>
+            <a href="clasificaciones.html"
+                title="Documento clasificaciones del proyecto LaVuelta2026">Clasificaciones</a>
+            <a href="juegos.html" title="Documento juegos del proyecto LaVuelta2026">Juegos</a>
+            <a href="ayuda.html" title="Documento ayuda del proyecto LaVuelta2026">Ayuda</a>
+        </nav>
+    </header>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página principal del proyecto LaVuelta2026">Inicio</a> >></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Callum Thornley</h2>
+
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Callum Thornley</li>
+                <li>05/08/2003</li>
+                <li>Reino Unido</li>
+                <li>RED BULL - BORA - HANSGROHE</li>
+                <li>Dorsal: 5</li>
+            </ul>
+            <picture>
+                <source media="(max-width: 768px)" srcset="multimedia/ciclistaMovil.png" width="158" height="203" />
+                <source media="(max-width: 1024px)" srcset="multimedia/ciclistaTablet.png" width="230" height="300" />
+                <img src="multimedia/ciclista.png" alt="Callum Thornley del equipo RED BULL - BORA - HANSGROHE"
+                    width="300" height="455" />
+            </picture>
+        </section>
+
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>Red Bull - BORA - hansgrohe</li>
+                <li>Red Bull - BORA - hansgrohe Rookies</li>
+                <li>Trinity Racing</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <tr>
+                    <th id="datos" scope="col">Datos</th>
+                    <th id="resultados" scope="col">Resultados</th>
+                </tr>
+                <tr>
+                    <th id="victorias" scope="row">Victorias</th>
+                    <td headers="resultados victorias">1</td>
+                </tr>
+                <tr>
+                    <th id="segundos" scope="row">Segundos puestos</th>
+                    <td headers="resultados segundos">1</td>
+                </tr>
+                <tr>
+                    <th id="terceros" scope="row">Terceros puestos</th>
+                    <td headers="resultados terceros">1</td>
+                </tr>
+                <tr>
+                    <th id="podios" scope="row">Podios</th>
+                    <td headers="resultados podios">3</td>
+                </tr>
+                <tr>
+                    <th id="top5" scope="row">Top 5</th>
+                    <td headers="resultados top5">5</td>
+                </tr>
+                <tr>
+                    <th id="top10" scope="row">Top 10</th>
+                    <td headers="resultados top10">6</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/RBH/red-bull-bora-hansgrohe">RED BULL - BORA -
+                    HANSGROHE</a> en la Vuelta Ciclista a España 2026.</p>
+            <video controls poster="multimedia/plantillaEquipo.png">
+                <source src="multimedia/equipoPresentacion.mp4" type="video/mp4" />
+                <source src="multimedia/equipoPresentacion.webm" type="video/webm" />
+            </video>
+
+            <audio controls>
+                <source src="multimedia/audiop5.mp3" type="audio/mpeg" />
+                <source src="multimedia/audiop5.wav" type="audio/wav" />
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mateo Escobedo Fraga</p>
+        <address>
+            <a href="mailto:UO308020@uniovi.es" title="Enviar correo al autor del proyecto">UO308020@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+
+</html>

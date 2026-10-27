@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Jaén a Sierra de la Pandera</name>
+<Style id="rojo">
+<IconStyle><color>ff0000ff</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle>
+<LineStyle><color>ff0000ff</color><width>4</width></LineStyle>
+</Style>
+<Style id="verde">
+<IconStyle><color>ff00ff00</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle>
+<LineStyle><color>ff00ff00</color><width>4</width></LineStyle>
+</Style>
+<Style id="azul">
+<IconStyle><color>ffff0000</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle>
+<LineStyle><color>ffff0000</color><width>4</width></LineStyle>
+</Style>
+<Style id="amarillo">
+<IconStyle><color>ff00ffff</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle>
+<LineStyle><color>ff00ffff</color><width>4</width></LineStyle>
+</Style>
+<Placemark>
+<name>Recorrido</name>
+<styleUrl>#amarillo</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>
+-3.74114,37.77782,392
+-3.69239,37.80137,504
+-3.63472,37.79208,691
+-3.58527,37.81093,705
+-3.53756,37.83880,583
+-3.53181,37.80556,781
+-3.53264,37.78327,877
+-3.58328,37.77995,849
+-3.62398,37.77469,812
+-3.63867,37.73772,772
+-3.68443,37.73707,476
+-3.72991,37.75847,500
+-3.79004,37.77029,552
+-3.80963,37.73273,717
+-3.81329,37.68621,651
+-3.80615,37.65846,989
+-3.83051,37.65191,1187
+-3.85476,37.65311,1122
+-3.89968,37.65171,750
+-3.92134,37.62882,682
+-3.90114,37.59416,730
+-3.93215,37.56240,648
+-3.93966,37.53312,658
+-3.93144,37.54048,654
+-3.89158,37.56159,975
+-3.87141,37.56592,1090
+-3.84745,37.57549,921
+-3.81129,37.60524,933
+-3.81258,37.63390,1341
+-3.77562,37.63130,1812
+-3.77562,37.63130,1812
+</coordinates></LineString>
+</Placemark>
+<Placemark>
+<name>km 5.94</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.69239,37.80137,504</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 11.81</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.63472,37.79208,691</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 17.85</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.58527,37.81093,705</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 23.77</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.53756,37.83880,583</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 29.73</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.53181,37.80556,781</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 35.65</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.53264,37.78327,877</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 41.61</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.58328,37.77995,849</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 47.62</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.62398,37.77469,812</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 53.47</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.63867,37.73772,772</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 59.42</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.68443,37.73707,476</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 65.31</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.72991,37.75847,500</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 71.31</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.79004,37.77029,552</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 77.28</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.80963,37.73273,717</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 83.21</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.81329,37.68621,651</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 89.11</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.80615,37.65846,989</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 95.03</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.85476,37.65311,1122</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 101.02</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.89968,37.65171,750</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 107.0</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.92134,37.62882,682</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 112.9</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.90114,37.59416,730</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 118.88</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.93215,37.56240,648</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 124.78</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.93144,37.54048,654</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 130.73</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.89158,37.56159,975</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 136.67</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.84745,37.57549,921</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 142.59</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.81129,37.60524,933</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>km 148.54</name>
+<styleUrl>#amarillo</styleUrl>
+<Point><coordinates>-3.81258,37.63390,1341</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Castillo de Locubín</name>
+<styleUrl>#azul</styleUrl>
+<Point><coordinates>-3.93966,37.53312,658</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Puerto de Los Villares</name>
+<styleUrl>#verde</styleUrl>
+<Point><coordinates>-3.83051,37.65191,1187</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Puerto de Locubín</name>
+<styleUrl>#verde</styleUrl>
+<Point><coordinates>-3.87141,37.56592,1090</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Sierra de la Pandera</name>
+<styleUrl>#verde</styleUrl>
+<Point><coordinates>-3.77562,37.63130,1812</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Salida: Jaén</name>
+<styleUrl>#rojo</styleUrl>
+<Point><coordinates>-3.74114,37.77782,392</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Meta: Sierra de la Pandera</name>
+<styleUrl>#rojo</styleUrl>
+<Point><coordinates>-3.77562,37.63130,1812</coordinates></Point>
+</Placemark>
+</Document>
+</kml>

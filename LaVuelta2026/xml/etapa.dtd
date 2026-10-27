@@ -1,0 +1,51 @@
+<!ELEMENT etapa (nombre, numero, longitud, fecha, tiempo_ganador, velocidad_media, desnivel,
+    salida, meta, tipo, referencias, fotografias, videos, podcasts, hitos, puntos_anonimos, 
+    clasificacion_etapa, clasificacion_general, clasificacion_equipos)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidades CDATA #REQUIRED>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempo_ganador (#PCDATA)>
+<!ELEMENT velocidad_media (#PCDATA)>
+<!ATTLIST velocidad_media unidades CDATA #REQUIRED>
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidades CDATA #REQUIRED>
+<!ELEMENT salida (lugar, coordenadas)>
+<!ELEMENT meta (lugar, coordenadas)>
+<!ELEMENT lugar (#PCDATA)>
+<!ELEMENT coordenadas (longitud_geo, latitud, altitud)>
+<!ELEMENT longitud_geo (#PCDATA)>
+<!ATTLIST longitud_geo unidades CDATA #REQUIRED>
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidades CDATA #REQUIRED>
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidades CDATA #REQUIRED>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT fotografias (fotografia, (fotografia, (fotografia, (fotografia, (fotografia)?)?)?)?)>
+<!ELEMENT fotografia (#PCDATA)>
+<!ELEMENT videos (video, (video, (video)?)?)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT podcasts (podcast, (podcast, (podcast)?)?)>
+<!ELEMENT podcast (#PCDATA)>
+<!ELEMENT hitos (puerto | sprint)+>
+<!ELEMENT puerto (nombre_hito, tipo_puerto, coordenadas, distancia)>
+<!ELEMENT sprint (nombre_hito, tipo_sprint, coordenadas, distancia)>
+<!ELEMENT nombre_hito (#PCDATA)>
+<!ELEMENT tipo_puerto (#PCDATA)>
+<!ELEMENT tipo_sprint (#PCDATA)>
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidades CDATA #REQUIRED>
+<!ELEMENT puntos_anonimos (punto+)>
+<!ELEMENT punto (nombre_punto?, coordenadas, distancia)>
+<!ELEMENT nombre_punto (#PCDATA)>
+<!ELEMENT clasificacion_etapa (clasificado, clasificado,clasificado)>
+<!ELEMENT clasificacion_general (clasificado, clasificado, clasificado)>
+<!ELEMENT clasificado (ciclista, diferencia)>
+<!ELEMENT ciclista (#PCDATA)>
+<!ELEMENT diferencia (#PCDATA)>
+<!ELEMENT clasificacion_equipos (equipo_clasificado, equipo_clasificado, equipo_clasificado)>
+<!ELEMENT equipo_clasificado (equipo, diferencia)>
+<!ELEMENT equipo (#PCDATA)>

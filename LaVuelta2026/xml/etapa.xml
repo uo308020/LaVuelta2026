@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+    <nombre>Jaén a Sierra de la Pandera</nombre>
+    <numero>14</numero>
+    <longitud unidades="km">154.5</longitud>
+    <fecha>2026-09-05</fecha>
+    <tiempo_ganador>04:15:09</tiempo_ganador>
+    <velocidad_media unidades="km/h">36.33</velocidad_media>
+    <desnivel unidades="m">4338</desnivel>
+    <salida>
+        <lugar>Jaén</lugar>
+        <coordenadas>
+            <longitud_geo unidades="grados">-3.74114</longitud_geo>
+            <latitud unidades="grados">37.77782</latitud>
+            <altitud unidades="m">392</altitud>
+        </coordenadas>
+    </salida>
+    <meta>
+        <lugar>Sierra de la Pandera</lugar>
+        <coordenadas>
+            <longitud_geo unidades="grados">-3.77562</longitud_geo>
+            <latitud unidades="grados">37.63130</latitud>
+            <altitud unidades="m">1812</altitud>
+        </coordenadas>
+    </meta>
+    <tipo>montaña</tipo>
+    <referencias>
+        <referencia>https://www.lavuelta.es/es/etapa-14</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Jaén</referencia>
+        <referencia>https://es.wikipedia.org/wiki/La_Pandera</referencia>
+        <referencia>https://www.esciclismo.com/actualidad/carretera/92885.html</referencia>
+    </referencias>
+    <fotografias>
+        <fotografia>../multimedia/salidaJaen.jpg</fotografia>
+        <fotografia>../multimedia/metaEtapa.jpg</fotografia>
+        <fotografia>../multimedia/ganador.jpg</fotografia>
+    </fotografias>
+    <videos>
+        <video>../multimedia/resumenEtapa.mp4</video>
+    </videos>
+    <podcasts>
+        <podcast>../multimedia/audioEtapa.mp3</podcast>
+    </podcasts>
+    <hitos>
+        <puerto>
+            <nombre_hito>Puerto de Los Villares</nombre_hito>
+            <tipo_puerto>2ª categoría</tipo_puerto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.83051</longitud_geo>
+                <latitud unidades="grados">37.65191</latitud>
+                <altitud unidades="m">1187</altitud>
+            </coordenadas>
+            <distancia unidades="km">92.8</distancia>
+        </puerto>
+        <sprint>
+            <nombre_hito>Castillo de Locubín</nombre_hito>
+            <tipo_sprint>intermedio</tipo_sprint>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.93966</longitud_geo>
+                <latitud unidades="grados">37.53312</latitud>
+                <altitud unidades="m">658</altitud>
+            </coordenadas>
+            <distancia unidades="km">123.6</distancia>
+        </sprint>
+        <puerto>
+            <nombre_hito>Puerto de Locubín</nombre_hito>
+            <tipo_puerto>bonificado</tipo_puerto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.87141</longitud_geo>
+                <latitud unidades="grados">37.56592</latitud>
+                <altitud unidades="m">1090</altitud>
+            </coordenadas>
+            <distancia unidades="km">133.2</distancia>
+        </puerto>
+        <puerto>
+            <nombre_hito>Sierra de la Pandera</nombre_hito>
+            <tipo_puerto>1ª categoría</tipo_puerto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.77562</longitud_geo>
+                <latitud unidades="grados">37.63130</latitud>
+                <altitud unidades="m">1812</altitud>
+            </coordenadas>
+            <distancia unidades="km">154.5</distancia>
+        </puerto>
+    </hitos>
+
+    <puntos_anonimos>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.69239</longitud_geo>
+                <latitud unidades="grados">37.80137</latitud>
+                <altitud unidades="m">504</altitud>
+            </coordenadas>
+            <distancia unidades="km">5.94</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.63472</longitud_geo>
+                <latitud unidades="grados">37.79208</latitud>
+                <altitud unidades="m">691</altitud>
+            </coordenadas>
+            <distancia unidades="km">11.81</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.58527</longitud_geo>
+                <latitud unidades="grados">37.81093</latitud>
+                <altitud unidades="m">705</altitud>
+            </coordenadas>
+            <distancia unidades="km">17.85</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.53756</longitud_geo>
+                <latitud unidades="grados">37.83880</latitud>
+                <altitud unidades="m">583</altitud>
+            </coordenadas>
+            <distancia unidades="km">23.77</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.53181</longitud_geo>
+                <latitud unidades="grados">37.80556</latitud>
+                <altitud unidades="m">781</altitud>
+            </coordenadas>
+            <distancia unidades="km">29.73</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.53264</longitud_geo>
+                <latitud unidades="grados">37.78327</latitud>
+                <altitud unidades="m">877</altitud>
+            </coordenadas>
+            <distancia unidades="km">35.65</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.58328</longitud_geo>
+                <latitud unidades="grados">37.77995</latitud>
+                <altitud unidades="m">849</altitud>
+            </coordenadas>
+            <distancia unidades="km">41.61</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.62398</longitud_geo>
+                <latitud unidades="grados">37.77469</latitud>
+                <altitud unidades="m">812</altitud>
+            </coordenadas>
+            <distancia unidades="km">47.62</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.63867</longitud_geo>
+                <latitud unidades="grados">37.73772</latitud>
+                <altitud unidades="m">772</altitud>
+            </coordenadas>
+            <distancia unidades="km">53.47</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.68443</longitud_geo>
+                <latitud unidades="grados">37.73707</latitud>
+                <altitud unidades="m">476</altitud>
+            </coordenadas>
+            <distancia unidades="km">59.42</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.72991</longitud_geo>
+                <latitud unidades="grados">37.75847</latitud>
+                <altitud unidades="m">500</altitud>
+            </coordenadas>
+            <distancia unidades="km">65.31</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.79004</longitud_geo>
+                <latitud unidades="grados">37.77029</latitud>
+                <altitud unidades="m">552</altitud>
+            </coordenadas>
+            <distancia unidades="km">71.31</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.80963</longitud_geo>
+                <latitud unidades="grados">37.73273</latitud>
+                <altitud unidades="m">717</altitud>
+            </coordenadas>
+            <distancia unidades="km">77.28</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.81329</longitud_geo>
+                <latitud unidades="grados">37.68621</latitud>
+                <altitud unidades="m">651</altitud>
+            </coordenadas>
+            <distancia unidades="km">83.21</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.80615</longitud_geo>
+                <latitud unidades="grados">37.65846</latitud>
+                <altitud unidades="m">989</altitud>
+            </coordenadas>
+            <distancia unidades="km">89.11</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.85476</longitud_geo>
+                <latitud unidades="grados">37.65311</latitud>
+                <altitud unidades="m">1122</altitud>
+            </coordenadas>
+            <distancia unidades="km">95.03</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.89968</longitud_geo>
+                <latitud unidades="grados">37.65171</latitud>
+                <altitud unidades="m">750</altitud>
+            </coordenadas>
+            <distancia unidades="km">101.02</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.92134</longitud_geo>
+                <latitud unidades="grados">37.62882</latitud>
+                <altitud unidades="m">682</altitud>
+            </coordenadas>
+            <distancia unidades="km">107.00</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.90114</longitud_geo>
+                <latitud unidades="grados">37.59416</latitud>
+                <altitud unidades="m">730</altitud>
+            </coordenadas>
+            <distancia unidades="km">112.90</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.93215</longitud_geo>
+                <latitud unidades="grados">37.56240</latitud>
+                <altitud unidades="m">648</altitud>
+            </coordenadas>
+            <distancia unidades="km">118.88</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.93144</longitud_geo>
+                <latitud unidades="grados">37.54048</latitud>
+                <altitud unidades="m">654</altitud>
+            </coordenadas>
+            <distancia unidades="km">124.78</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.89158</longitud_geo>
+                <latitud unidades="grados">37.56159</latitud>
+                <altitud unidades="m">975</altitud>
+            </coordenadas>
+            <distancia unidades="km">130.73</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.84745</longitud_geo>
+                <latitud unidades="grados">37.57549</latitud>
+                <altitud unidades="m">921</altitud>
+            </coordenadas>
+            <distancia unidades="km">136.67</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.81129</longitud_geo>
+                <latitud unidades="grados">37.60524</latitud>
+                <altitud unidades="m">933</altitud>
+            </coordenadas>
+            <distancia unidades="km">142.59</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitud_geo unidades="grados">-3.81258</longitud_geo>
+                <latitud unidades="grados">37.63390</latitud>
+                <altitud unidades="m">1341</altitud>
+            </coordenadas>
+            <distancia unidades="km">148.54</distancia>
+        </punto>
+    </puntos_anonimos>
+
+    <clasificacion_etapa>
+        <clasificado>
+            <ciclista>Marco Brenner</ciclista>
+            <diferencia>00:00:00</diferencia>
+        </clasificado>
+        <clasificado>
+            <ciclista>Santiago Buitrago</ciclista>
+            <diferencia>00:00:01</diferencia>
+        </clasificado>
+        <clasificado>
+            <ciclista>Cristián Rodríguez</ciclista>
+            <diferencia>00:00:11</diferencia>
+        </clasificado>
+    </clasificacion_etapa>
+
+    <clasificacion_general>
+        <clasificado>
+            <ciclista>Enric Mas</ciclista>
+            <diferencia>00:00:00</diferencia>
+        </clasificado>
+        <clasificado>
+            <ciclista>Felix Gall</ciclista>
+            <diferencia>00:02:06</diferencia>
+        </clasificado>
+        <clasificado>
+            <ciclista>Primož Roglič</ciclista>
+            <diferencia>00:02:10</diferencia>
+        </clasificado>
+    </clasificacion_general>
+
+    <clasificacion_equipos>
+        <equipo_clasificado>
+            <equipo>Decathlon CMA CGM</equipo>
+            <diferencia>00:00:00</diferencia>
+        </equipo_clasificado>
+        <equipo_clasificado>
+            <equipo>XDS Astana</equipo>
+            <diferencia>01:02:02</diferencia>
+        </equipo_clasificado>
+        <equipo_clasificado>
+            <equipo>Bahrain Victorious</equipo>
+            <diferencia>01:12:12</diferencia>
+        </equipo_clasificado>
+    </clasificacion_equipos>
+
+</etapa>
