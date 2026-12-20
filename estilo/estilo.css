@@ -1,0 +1,103 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Mateo Escobedo Fraga */
+/*  Correo electrónico (uniovi): UO308020@uniovi.es */
+/*  Grupo de laboratorio: 7 */
+/* ***************************************/
+
+/* Gama cromática
+   Color principal (#8B0000) rojo oscuro
+      - Contraste de 10.01:1 con color blanco (AAA)
+      - Contraste de 8.27:1 con color secundario (AAA)
+      - Contraste de 2.09:1 con color negro (no cumple, se descarta)
+   Color secundario (#F5E6E8) rosa claro
+      - Contraste de 17.36:1 con color negro (AAA)
+      - Contraste de 8.27:1 con color principal (AAA)
+      - Contraste de 1.2:1 con color blanco (no cumple, se descarta)
+   Color blanco (#FFFFFF)
+   Color negro (#000000)
+*/
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #8B0000;
+    --color-secundario: #F5E6E8;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 001 */
+body {
+    font-family: Verdana, Tahoma, sans-serif;
+    color: var(--color-negro);
+    background-color: var(--color-blanco);
+}
+
+/* Especificidad: 001, 001, 001 */
+h2,
+h3,
+h4 {
+    color: var(--color-principal); /*ADVERTENCIA: color de fondo heredado de body --color-blanco (contraste 10.01:1, AAA) */
+}
+
+/* Especificidad: 001, 001 */
+header,
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+}
+
+/* Especificidad: 002, 002 */
+header a,
+footer a {
+    color: var(--color-secundario); /*ADVERTENCIA: color de fondo heredado de header y footer --color-principal */
+    text-decoration-line: none;
+}
+
+/* Especificidad: 012, 013 */
+header a[aria-current="page"],
+div:has(search) > a[aria-current="page"] {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+}
+
+/* Especificidad: 004 */
+div:has(search) + nav ol {
+    font-size: 0.8em;
+    list-style: none;
+}
+
+/* Especificidad: 005 */
+div:has(search) + nav > ol > li {
+    display: inline;
+}
+
+/* Especificidad: 015 */
+div:has(search) + nav > ol > li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:first-child {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:nth-child(3) {
+    font-size: 1.5em;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    border: none;
+}
