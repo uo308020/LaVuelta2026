@@ -33,15 +33,15 @@
         <referencia>https://www.esciclismo.com/actualidad/carretera/92885.html</referencia>
     </referencias>
     <fotografias>
-        <fotografia>../multimedia/salidaJaen.jpg</fotografia>
-        <fotografia>../multimedia/metaEtapa.jpg</fotografia>
-        <fotografia>../multimedia/ganador.jpg</fotografia>
+        <fotografia>multimedia/salidaJaen.jpg</fotografia>
+        <fotografia>multimedia/metaEtapa.jpg</fotografia>
+        <fotografia>multimedia/ganador.jpg</fotografia>
     </fotografias>
     <videos>
-        <video>../multimedia/resumenEtapa.mp4</video>
+        <video>multimedia/resumenEtapa.mp4</video>
     </videos>
     <podcasts>
-        <podcast>../multimedia/audioEtapa.mp3</podcast>
+        <podcast>multimedia/audioEtapa.mp3</podcast>
     </podcasts>
     <hitos>
         <puerto>

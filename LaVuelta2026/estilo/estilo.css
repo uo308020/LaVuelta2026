@@ -37,6 +37,13 @@ body {
     background-color: var(--color-blanco);
 }
 
+/* Especificidad: 001, 001, 001 */
+h2,
+h3,
+h4 {
+    color: var(--color-principal); /*ADVERTENCIA: color de fondo heredado de body --color-blanco (contraste 10.01:1, AAA) */
+}
+
 /* Especificidad: 001, 001 */
 header,
 footer {
@@ -51,25 +58,26 @@ footer a {
     text-decoration-line: none;
 }
 
-/* Especificidad: 012 */
-header a[aria-current="page"] {
+/* Especificidad: 012, 013 */
+header a[aria-current="page"],
+div:has(search) > a[aria-current="page"] {
     background-color: var(--color-secundario);
     color: var(--color-principal);
 }
 
-/* Especificidad: 003 */
-header + nav ol {
+/* Especificidad: 004 */
+div:has(search) + nav ol {
     font-size: 0.8em;
     list-style: none;
 }
 
-/* Especificidad: 004 */
-header + nav > ol > li {
+/* Especificidad: 005 */
+div:has(search) + nav > ol > li {
     display: inline;
 }
 
-/* Especificidad: 014 */
-header + nav > ol > li:last-child {
+/* Especificidad: 015 */
+div:has(search) + nav > ol > li:last-child {
     font-weight: bold;
 }
 
@@ -87,4 +95,9 @@ section:has(picture) > ul > li:nth-child(3) {
 /* Especificidad: 014 */
 section:has(picture) > ul > li:nth-child(4) {
     font-weight: bold;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    border: none;
 }
